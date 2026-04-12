@@ -9,8 +9,7 @@
 ## რეპოზიტორიის სტრუქტურა
 
 ```
-House_Prices/
-│
+
 ├── model-experiment.ipynb     ← EDA, preprocessing, ექსპერიმენტები
 ├── model-inference.ipynb      ← საუკეთესო მოდელის ჩამოტვირთვა, პროგნოზი, submission
 └── README.md
